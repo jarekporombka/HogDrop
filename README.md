@@ -1,38 +1,38 @@
 # HogDrop
 
-HogDrop is a classic turn-based dice game inspired by the traditional wooden pig dice game (*Schweinchenspiel*). Built with Godot 4, designed specifically for Android — completely free, open-source, and ad-free.
+**HogDrop** is a cozy turn-based dice game for Android inspired by the traditional wooden pig dice game (*Schweinchenspiel*). Built by **HogWorks** with Godot 4 — completely free, open-source, ad-free, and playable offline.
+
+<p align="center">
+  <img src="screenshots/00_Main.png" width="23%" alt="HogDrop Gameplay" />
+  <img src="screenshots/01_home.png" width="23%" alt="HogDrop Menu" />
+  <img src="screenshots/02_anleitung.png" width="23%" alt="HogDrop How to Play" />
+  <img src="screenshots/03_multiplayer_wlan.png" width="23%" alt="HogDrop WLAN Multiplayer" />
+</p>
 
 ## Features
-- **Classic Gameplay:** Roll the dice, place your pigs on the wooden board, and try to empty your stash first. Choose between 36 (Quick), 48 (Medium), or classic 60 pigs.
-- **Local Pass & Play + Bots:** Play with 2–4 players on the same device or challenge bots with 3 play styles (*Cautious*, *Balanced*, *Risky*). Interrupted local games are saved automatically so you can continue anytime.
-- **Multiplayer (WLAN & Bluetooth):** Play with 2–4 friends on separate phones or tablets over home Wi-Fi (WLAN) or direct Android Bluetooth (open-source RFCOMM, no Google Play Services required) using the illustrated **Pen Radar** lobby, with live disconnect pause & rejoin!
-- **Visual Guide & Interactive Live Demo:** Built-in *How to Play* screen with illustrated rule cards and a step-by-step animated demo right on the board.
-- **Clean Wooden Aesthetic:** Cozy, handcrafted look with warm wood textures, custom pig illustrations, and clear visual indicators (single pigs, `×5` wooden crates, and `×10` Big Pigs).
-- **Portrait & Landscape:** Supports both vertical (phone) and horizontal (tablet/landscape) screen layouts, plus sound effects, haptic feedback, and quick mute toggles right on the game screen.
-- **Privacy-Friendly & Ad-Free:** No ads, no tracking, no in-app purchases, and fully playable offline.
-- **Open Source:** Licensed under GNU GPLv3 and built for easy distribution via F-Droid.
+- **Classic Gameplay:** Roll the dice, place your pigs on the wooden board, and empty your stash first (36, 48, or classic 60 pigs).
+- **Local Pass & Play, Bots & WLAN:** Play with 2–4 players on one device, challenge bots (*Cautious*, *Balanced*, *Risky*), or play together over local Wi-Fi.
+- **Handcrafted Wooden Look:** Warm wood textures, custom pig illustrations, and clear stack markers (`×5` crates, `×10` Big Pigs).
+- **Portrait & Landscape:** Full support for phones and tablets, with quick Sound & Haptics toggles.
+- **No Ads, No Tracking:** 100% offline, open-source, and F-Droid friendly.
+
+## Download
+Download the latest Android APK directly from the [GitHub Releases](https://github.com/jarekporombka/HogDrop/releases) page.
 
 ## Languages
-- German (Deutsch)
-- English
-- Polish (Polski)
+Deutsch • English • Polski
 
-## Tech Stack
-- **Engine:** Godot Engine 4 (GDScript)
-- **Android Bluetooth Plugin:** Pure Java open-source RFCOMM plugin (`android_plugin/HogDropBluetoothPlugin.java`, zero proprietary dependencies)
-- **Target Platform:** Android (`com.jarekporombka.hogdrop`)
+## Tech Stack & Links
+- **Engine:** Godot Engine 4 (GDScript, Mobile)
+- **Platform:** Android (`com.jarekporombka.hogdrop`)
 - **Website:** [hogworks.de](https://hogworks.de)
 - **Source Code:** [github.com/jarekporombka/HogDrop](https://github.com/jarekporombka/HogDrop)
-
-## Installation
-You can download the latest APK directly from the [GitHub Releases](https://github.com/jarekporombka/HogDrop/releases) page, or install it via F-Droid once published.
+- **License:** GNU GPLv3 — see [LICENSE](LICENSE)
 
 ## Support
-If you enjoy the game and want to support development, you can buy me a coffee:
+If you enjoy HogDrop and want to support development, feel free to buy me a coffee:
 - [PayPal](https://paypal.me/jarekporombka)
 - [Ko-fi](https://ko-fi.com/jarekporombka)
 
-## License
-This project is licensed under the GNU General Public License v3.0 (GPLv3) — see the [LICENSE](LICENSE) file for details.
-
-Copyright © 2026 HogWorks • Jarek Porombka
+---
+Copyright © 2026 **HogWorks • Jarek Porombka** — [hogworks.de](https://hogworks.de)
