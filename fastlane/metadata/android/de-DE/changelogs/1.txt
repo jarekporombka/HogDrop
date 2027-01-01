@@ -1,0 +1,1 @@
+Erste Veröffentlichung (v1.0) mit Bot-Modus, lokalem WLAN-Multiplayer und Anleitung.

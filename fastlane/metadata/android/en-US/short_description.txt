@@ -1,0 +1,1 @@
+Classic dice-and-pigs tabletop board game with bots and local WLAN play.

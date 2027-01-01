@@ -1,0 +1,11 @@
+HogDrop to nowoczesna, czysta wersja klasycznej gry planszowej ze świnkami i kostką na Androida.
+
+Rzucaj kością, rozstawiaj świnki na drewnianej planszy i sprawdź swoje szczęście. Graj solo przeciwko botom albo ze znajomymi w lokalnej sieci Wi-Fi (WLAN).
+
+Funkcje:
+- Klasyczna mechanika gry planszowej z elementem ryzyka
+- Tryb solo z botami oraz multiplayer po lokalnym Wi-Fi
+- Estetyczna oprawa i przejrzysty interfejs
+- 100% darmowa, open-source (GPL-3.0), bez reklam i bez mikropłatności
+
+Stworzone przez HogWorks (https://hogworks.de).

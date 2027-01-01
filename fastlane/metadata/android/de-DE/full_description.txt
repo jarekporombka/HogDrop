@@ -1,0 +1,11 @@
+HogDrop ist eine moderne, saubere Android-Umsetzung des klassischen Schweinchen-Würfelbrettspiels.
+
+Würfle, setze deine Schweinchen auf das Holzbrett und fordere dein Glück heraus. Spiele allein gegen Bots oder gemeinsam mit Freunden im lokalen WLAN.
+
+Features:
+- Klassische Würfel- und Glücksspiel-Mechanik
+- Einzelspieler gegen Bots & lokaler WLAN-Mehrspielermodus
+- Liebevoll gestaltete Holzbrett-Optik und klare Bedienung
+- 100 % kostenlos, Open-Source (GPL-3.0), ohne Werbung, ohne Tracker
+
+Entwickelt von HogWorks (https://hogworks.de).

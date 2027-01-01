@@ -1,0 +1,11 @@
+HogDrop is a clean, modern Android tribute to the classic dice-and-pigs tabletop board game.
+
+Roll the die, place your pigs on the wooden board, and push your luck to empty your stash first. Play solo against smart bots or challenge friends together over local Wi-Fi (WLAN).
+
+Features:
+- Classic push-your-luck dice board game mechanics
+- Solo mode against bots & local WLAN multiplayer
+- Clean handcrafted visuals and tactile sound effects
+- 100% free, open-source (GPL-3.0), no ads, no trackers, no microtransactions
+
+Built by HogWorks (https://hogworks.de).

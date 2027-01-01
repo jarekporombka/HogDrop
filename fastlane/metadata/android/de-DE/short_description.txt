@@ -1,0 +1,1 @@
+Klassisches Schweinchen-Würfelbrettspiel gegen Bots oder im lokalen WLAN.
